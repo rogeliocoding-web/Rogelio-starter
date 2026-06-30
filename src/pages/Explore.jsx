@@ -33,6 +33,9 @@ const Explore = () => {
           <div className="container">
             <div className="row">
               <ExploreItems />
+
+              does this work 
+              
             </div>
           </div>
         </section>
@@ -42,3 +45,5 @@ const Explore = () => {
 };
 
 export default Explore;
+
+
