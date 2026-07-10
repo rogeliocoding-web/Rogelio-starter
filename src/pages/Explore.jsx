@@ -34,8 +34,8 @@ const Explore = () => {
             <div className="row">
               <ExploreItems />
 
-              does this work 
-              
+        
+
             </div>
           </div>
         </section>
