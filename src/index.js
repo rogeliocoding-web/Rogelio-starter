@@ -5,6 +5,7 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import axios from 'axios';
 
+
 axios.get('https://us-central1-nft-cloud-functions.cloudfunctions.net/hotCollections')
   .then(response => {
     console.log(response.data); // the data you fetched

@@ -3,11 +3,19 @@ import EthImage from "../images/ethereum.svg";
 import { Link } from "react-router-dom";
 import AuthorImage from "../images/author_thumbnail.jpg";
 import nftImage from "../images/nftImage.jpg";
+import axios from "axios";
+import { useState } from "react";
 
 const ItemDetails = () => {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+  const [data, setData] = useState([]);
+  const fetchData = async () => {
+    const res = await  axios.get("https://us-central1-nft-cloud-functions.cloudfunctions.net/hotCollections")
+   console.log({res})
+   setData(res.data)
+  };
+  useEffect(()=> {
+    fetchData()
+  },[])
 
   return (
     <div id="wrapper">
@@ -24,7 +32,7 @@ const ItemDetails = () => {
                 />
               </div>
               <div className="col-md-6">
-                <div className="item_info">
+                <div className="item_info" key={index}>
                   <h2>Rainbow Style #194</h2>
 
                   <div className="item_info_counts">
